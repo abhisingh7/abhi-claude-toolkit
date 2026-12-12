@@ -8,6 +8,11 @@
   },
   "plugins": [
     {
+      "name": "blast-radius",
+      "source": "./mods/blast-radius",
+      "description": "Holds risky shell commands (rm -rf, git reset --hard, git clean, force push, migrations) and shows what they would change in a card above the prompt, with Proceed and Cancel"
+    },
+    {
       "name": "cache-clock",
       "source": "./mods/cache-clock",
       "description": "Counts down until the chat's prompt cache goes cold, above the prompt. When a big chat goes cold, offers a handoff to a fresh chat. Keep warm pings the cache in the background so it does not go cold"
