@@ -20,6 +20,7 @@ Then install any plugin from it:
 
 | Mod | What it does |
 |---|---|
+| [blast-radius](mods/blast-radius) | Holds risky shell commands and shows what they would delete or change, above the prompt, with Proceed and Cancel. Modified copy of claude-code-playground's Blast Radius (Apache-2.0). |
 | [cache-clock](mods/cache-clock) | Counts down until the chat's prompt cache goes cold. Offers a handoff when a big chat goes cold, and can ping the cache to keep it warm. |
 | [efficient-browser-use](mods/efficient-browser-use) | Cheaper browser tasks: shrinks every screenshot Claude takes, or has Haiku describe it in words. |
 | [effort-optimizer](mods/effort-optimizer) | Reads each prompt, picks the effort level it needs, and offers to switch to it. |
